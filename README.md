@@ -42,7 +42,8 @@ flowchart TD
     X --> V
     V --> D{"Acceptance criteria met?"}
     D -- "Yes" --> O["Final response / 结果"]
-    D -- "No · bounded retry" --> S
+    D -- "No · retry budget available" --> S
+    D -- "No · budget exhausted" --> F["Escalate or return partial result / 人工复核或部分结果"]
     R <--> M["Shared State · Context · Memory"]
     X <--> M
     S <--> M
