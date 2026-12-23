@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-labelledby="title desc">
+<title id="title">Ethan Liu — AI Mission Control</title><desc id="desc">Multi-Agent Systems, AI Application Engineering and Backend Development.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07131f"/><stop offset="1" stop-color="#14243a"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#2d566f" stroke-width=".65"/></pattern>
+</defs>
+<rect x="1" y="1" width="898" height="238" rx="17" fill="url(#bg)" stroke="#28516a"/>
+<rect x="1" y="1" width="898" height="238" rx="17" fill="url(#grid)" opacity=".20"/>
+<path d="M25 39H875 M25 200H875" stroke="#28516a"/>
+<path d="M25 39H155 M745 200H875" stroke="#22d3ee" stroke-width="2.5"/>
+<g font-family="monospace"><text x="26" y="26" font-size="12" fill="#67e8f9">ETHANCLIU / AI MISSION CONTROL</text><text x="874" y="26" text-anchor="end" font-size="11" fill="#b4c7d9">ENGINEERING PORTFOLIO</text>
+<text x="26" y="80" font-size="13" font-weight="bold" fill="#a78bfa">MULTI-AGENT SYSTEMS</text><text x="25" y="133" font-size="50" font-weight="bold" fill="#f1f5f9">ETHAN LIU</text>
+<text x="27" y="158" font-size="15" fill="#67e8f9">AI APPLICATION &amp; BACKEND ENGINEERING</text><text x="27" y="180" font-size="12" fill="#b4c7d9">Orchestrate. Retrieve. Execute. Evaluate.</text>
+<text x="27" y="221" font-size="11" fill="#b4c7d9">CONTEXT / MEMORY / MCP / HARNESS / RUNTIME / EVALS</text></g>
+<g stroke-width="1.5" fill="none"><path d="M687 76V103H564V126 M687 103H687V126 M687 103H810V126" stroke="#22d3ee"/><path d="M564 157V182H810V157 M687 157V182" stroke="#a78bfa" stroke-dasharray="4 4"/></g>
+<g font-family="monospace" font-size="11" text-anchor="middle"><rect x="617" y="52" width="140" height="31" rx="6" fill="#10384a" stroke="#22d3ee"/><text x="687" y="71" fill="#cffafe">SUPERVISOR</text>
+<rect x="516" y="126" width="96" height="31" rx="6" fill="#122c45" stroke="#67e8f9"/><text x="564" y="145" fill="#bae6fd">RESEARCH</text><rect x="639" y="126" width="96" height="31" rx="6" fill="#122c45" stroke="#67e8f9"/><text x="687" y="145" fill="#bae6fd">EXECUTION</text><rect x="762" y="126" width="96" height="31" rx="6" fill="#122c45" stroke="#67e8f9"/><text x="810" y="145" fill="#bae6fd">REVIEWER</text>
+<rect x="626" y="172" width="122" height="19" rx="4" fill="#242640" stroke="#a78bfa"/><text x="687" y="185" font-size="9" fill="#ddd6fe">SHARED STATE</text></g>
+<circle cx="687" cy="103" r="3" fill="#cffafe"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle>
+</svg>
