@@ -1,6 +1,8 @@
 <div align="center">
 
-# `>_ ETHAN LIU`
+<img src="assets/mission-control.svg" width="100%" alt="Ethan Liu — AI Mission Control: Multi-Agent Systems and AI Application Engineering" />
+
+# Ethan Liu · AI Mission Control
 
 **Multi-Agent Systems · AI Application Engineering · Backend Development**
 
@@ -8,28 +10,17 @@
 
 *Building reliable agentic applications, one tested workflow at a time.*
 
-[![Multi-Agent](https://img.shields.io/badge/FOCUS-MULTI--AGENT-238636?style=for-the-badge)](#-multi-agent-architecture)
+![Multi-Agent](https://img.shields.io/badge/FOCUS-MULTI--AGENT-0891b2?style=for-the-badge)
+![Agentic RAG](https://img.shields.io/badge/RESEARCH-AGENTIC_RAG-7c3aed?style=for-the-badge)
 [![GitHub](https://img.shields.io/badge/GITHUB-ETHANCLIU-161B22?style=for-the-badge&logo=github)](https://github.com/ethancliu)
 
 </div>
-
----
-
-### `$ whoami`
-
-```yaml
-name: Ethan Liu
-focus: Multi-Agent Systems
-direction: AI Application Backend Engineering
-approach: practical, testable, observable
-motto: "Live bravely"
-```
 
 I explore how to turn LLMs into reliable, controllable business applications through agent orchestration, retrieval, tools, and evaluation.
 
 我关注如何把大模型能力转化为可靠、可控的业务系统，重点研究多 Agent 协作、检索、工具调用与工程化评测。
 
-### `$ multi-agent architecture`
+## Multi-Agent Architecture / 多智能体架构
 
 **Reference design / 多 Agent 参考架构（设计与学习目标，非已上线系统）**
 
@@ -51,9 +42,9 @@ flowchart TD
     R -.-> H["Harness · Runtime · Evals · Tracing"]
     X -.-> H
     V -.-> H
-    classDef supervisor fill:#123524,stroke:#3fb950,color:#e6edf3;
-    classDef agent fill:#172d45,stroke:#58a6ff,color:#e6edf3;
-    classDef infra fill:#2b2040,stroke:#a371f7,color:#e6edf3;
+    classDef supervisor fill:#10384a,stroke:#22d3ee,color:#e6edf3;
+    classDef agent fill:#122c45,stroke:#67e8f9,color:#e6edf3;
+    classDef infra fill:#242640,stroke:#a78bfa,color:#e6edf3;
     class S supervisor;
     class R,X,V agent;
     class M,H infra;
@@ -63,18 +54,60 @@ flowchart TD
 - **Reliability / 可靠性：** validation, timeouts, retries, human approval, recovery and regression tests.
 - **Observability / 可观测性：** tool-call traces, failure analysis, latency, tokens and task-level evaluation.
 
-### `$ ls projects/`
+## Featured Projects / 项目矩阵
 
-Public project repositories / 公开项目仓库
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Project / 项目 | Scenario / 业务场景 |
-| :--- | :--- |
-| [Business Attribution Analysis](https://github.com/ethancliu/Business-Attribution-Analysis-System) | Multi-turn attribution, evidence collection and analysis reports / 多轮经营归因与报告 |
-| [Contract Approval Review](https://github.com/ethancliu/Contract-approval-review-system) | Contract risk review and human approval support / 合同风险审查与人工审批辅助 |
-| [E-commerce Risk Control](https://github.com/ethancliu/E-commerce-Risk-Control-System) | Real-time risk identification, rules and human review / 风险识别、规则判断与人工复核 |
-| [E-commerce Operations Assistant](https://github.com/ethancliu/E-commerce-Operations-Assistant) | Product diagnosis, creative planning and operations review / 商品诊断、内容策划与运营复盘 |
+### [Business Attribution Analysis](https://github.com/ethancliu/Business-Attribution-Analysis-System)
 
-These are public repositories; their individual READMEs and code are the source of truth for implementation status. / 以上为公开仓库，具体实现进度以各仓库源码和说明为准，不代表生产部署。
+![Analysis](https://img.shields.io/badge/BUSINESS-ANALYTICS-0891b2?style=flat-square)
+
+Multi-turn attribution, evidence collection and analytical reports.
+
+多轮经营归因、证据收集与分析报告。
+
+</td>
+<td width="50%" valign="top">
+
+### [Contract Approval Review](https://github.com/ethancliu/Contract-approval-review-system)
+
+![Review](https://img.shields.io/badge/CONTRACT-REVIEW-7c3aed?style=flat-square)
+
+Risk identification and human approval support.
+
+合同风险审查与人工审批辅助。
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [E-commerce Risk Control](https://github.com/ethancliu/E-commerce-Risk-Control-System)
+
+![Risk](https://img.shields.io/badge/RISK-CONTROL-0e7490?style=flat-square)
+
+Risk identification, decision rules and manual review.
+
+风险识别、规则判断与人工复核。
+
+</td>
+<td width="50%" valign="top">
+
+### [E-commerce Operations Assistant](https://github.com/ethancliu/E-commerce-Operations-Assistant)
+
+![Operations](https://img.shields.io/badge/E--COMMERCE-OPERATIONS-9333ea?style=flat-square)
+
+Product diagnosis, creative planning and operations review.
+
+商品诊断、内容策划与经营复盘。
+
+</td>
+</tr>
+</table>
+
+Public repositories / 公开仓库。Implementation status is documented in each repository; no production deployment is implied. / 实现进度以各仓库源码和说明为准，不代表生产部署。
 
 **Course & personal practice / 课程与个人实践**
 
@@ -82,7 +115,7 @@ These are public repositories; their individual READMEs and code are the source 
 - **Text-to-SQL:** schema linking, SQL generation, validation and correction. / 自然语言问数、Schema Linking、SQL 校验与修正。
 - **YAML Workflow Engine:** deterministic orchestration, tool calls and pause/resume. / 确定性工作流编排、工具调用与暂停恢复。
 
-### `$ cat tech_stack`
+## Technical Focus / 技术方向
 
 **Hands-on practice / 实践技术**
 
@@ -106,7 +139,7 @@ These are public repositories; their individual READMEs and code are the source 
 | Quality | Agent Evals · tracing · failure recovery · testing |
 | Backend | Python · FastAPI · Java · data persistence |
 
-### `$ cat roadmap.md`
+## Development Roadmap / 进阶路线
 
 - [ ] Build a reproducible supervisor-and-worker multi-agent prototype / 多 Agent 协作原型
 - [ ] Add retrieval, shared state and context budgets / 检索、共享状态与上下文管理
@@ -114,9 +147,13 @@ These are public repositories; their individual READMEs and code are the source 
 - [ ] Implement runtime checkpoints and bounded recovery / 运行时持久化与故障恢复
 - [ ] Create an evaluation dataset, failure traces and regression suite / 评测集、失败日志与回归测试
 
-### `$ git activity`
+## Engineering Activity / 工程活动
+
+<div align="center">
 
 [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ethancliu&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/ethancliu?tab=overview)
+
+</div>
 
 [View live GitHub contribution history / 查看实时贡献记录](https://github.com/ethancliu?tab=overview#js-contribution-activity)
 
@@ -126,6 +163,6 @@ These are public repositories; their individual READMEs and code are the source 
 
 <div align="center">
 
-`> live bravely | build carefully | keep learning_`
+**Live bravely · Build carefully · Keep learning**
 
 </div>
