@@ -22,7 +22,7 @@ I explore how to turn LLMs into reliable, controllable business applications thr
 
 ## Multi-Agent Architecture / 多智能体架构
 
-**Reference design / 多 Agent 参考架构（设计与学习目标，非已上线系统）**
+**Multi-Agent Reference Architecture / 多 Agent 参考架构**
 
 ```mermaid
 flowchart TD
@@ -109,7 +109,7 @@ Product diagnosis, creative planning and operations review.
 
 Public repositories / 公开仓库。Implementation status is documented in each repository; no production deployment is implied. / 实现进度以各仓库源码和说明为准，不代表生产部署。
 
-**Course & personal practice / 课程与个人实践**
+**Engineering Practice Projects / 工程实践项目**
 
 - **RAG Knowledge Assistant:** document parsing, hybrid retrieval, reranking and retrieval evaluation. / 文档解析、混合检索、重排序与召回评测。
 - **Text-to-SQL:** schema linking, SQL generation, validation and correction. / 自然语言问数、Schema Linking、SQL 校验与修正。
